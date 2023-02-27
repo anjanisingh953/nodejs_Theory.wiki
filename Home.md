@@ -1,1 +1,1 @@
-Welcome to the nodejs_Theory wiki!
+The main purpose of the middleware is to modify the req and res objects, and then compile and execute any code that is required. 
