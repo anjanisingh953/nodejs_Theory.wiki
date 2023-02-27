@@ -1,4 +1,9 @@
+### Que What is middleware in Node.js ?
+The middleware in node.js is a function that will have all the access for requesting an object, responding to an object, and moving to the next middleware function in the application request-response cycle. This function can be used for modifying the req and res objects for tasks 
+like adding response headers, parsing requesting bodies, and so on.
+
+### Que Why is middleware needed ?
+Middleware is required for helping developers in building applications more effectively and efficiently. The middleware will act as a connection between data, applications, and the users. When you are an organization with a multi-cloud environment, then middleware will make it more cost-effective for the development and running of the application at scale.
+
 ### Que What is middleware in nodejs ?
-
 The main purpose of the middleware is to modify the req and res objects, and then compile and execute any code that is required.
-
